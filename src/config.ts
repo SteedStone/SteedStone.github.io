@@ -115,6 +115,16 @@ export const siteConfig = {
   ],
   experience: [
     {
+      company: "BlaCS-Scholes – CentraleSupélec",
+      title: "Scientific Committee Member",
+      dateRange: "Oct 2026 – Present",
+      link: "https://www.blacs-scholes.fr/",
+      bullets: [
+        "Member of the scientific committee of the CentraleSupélec quantitative research club: designing and publishing project ideas in quantitative finance, mathematics and computer science for club members.",
+        "Designed and developed the association's entire website, including its newsletter, project platform and events pages.",
+      ],
+    },
+    {
       company: "LSM Investment Club – UCLouvain",
       title: "Quantitative Analyst",
       dateRange: "Oct 2025 – Present",
